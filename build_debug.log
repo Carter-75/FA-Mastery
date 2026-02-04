@@ -1,0 +1,69 @@
+Initialized native services in: C:\Users\carte\.gradle\native
+Initialized jansi services in: C:\Users\carte\.gradle\native
+Found daemon DaemonInfo{pid=42944, address=[0048fff4-394c-4d1c-a796-bab9caf5f9db port:52964, addresses:[/127.0.0.1]], state=Idle, lastBusy=1770084993442, context=DefaultDaemonContext[uid=51b740c7-a9c8-4131-a66f-e09911010e19,javaHome=C:\Users\carte\.antigravity\extensions\redhat.java-1.52.0-win32-x64\jre\21.0.9-win32-x86_64,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\carte\.gradle\daemon,pid=42944,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx1G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+JVM is incompatible.
+Wanted: DaemonRequestContext{jvmCriteria=C:\Java (no Daemon JVM specified, using current Java home), daemonOpts=[-Xmx1G, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+Actual: DefaultDaemonContext[uid=51b740c7-a9c8-4131-a66f-e09911010e19,javaHome=C:\Users\carte\.antigravity\extensions\redhat.java-1.52.0-win32-x64\jre\21.0.9-win32-x86_64,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\carte\.gradle\daemon,pid=42944,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx1G,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+  Looking for a different daemon...
+The client will now receive all logging from the daemon (pid: 77344). The daemon log file: C:\Users\carte\.gradle\daemon\9.3.0\daemon-77344.out.log
+Starting 6th build in daemon [uptime: 10 mins 51.143 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 1 GiB]
+Using 20 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=true, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=true, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Now considering [C:\Users\carte\OneDrive\Desktop\Code\MC Mods\FreshAnimations] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Users\carte\OneDrive\Desktop\Code\MC Mods\FreshAnimations\settings.gradle'.
+Projects loaded. Root project using build file 'C:\Users\carte\OneDrive\Desktop\Code\MC Mods\FreshAnimations\build.gradle'.
+Included projects: [root project 'FreshAnimations']
+
+> Configure project :
+Evaluating root project 'FreshAnimations' using build file 'C:\Users\carte\OneDrive\Desktop\Code\MC Mods\FreshAnimations\build.gradle'.
+Resolved plugin [id: 'net.fabricmc.fabric-loom-remap', version: '1.15-SNAPSHOT']
+Resolved plugin [id: 'maven-publish']
+Fabric Loom: 1.15.3
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.2.20-release-333) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.2.20/1f04dd6a9950a57b90ab8fa536337ba76dee4f59/kotlin-metadata-jvm-2.2.20.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.9) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.9/c29635c8a7afa03d74b33c1884df8abb2b3f3dcc/asm-9.9.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.9) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.9/bf4fa6e66638851c1cd22c2caea0c3ee5d5f437/asm-analysis-9.9.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.9) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.9/db9165a3bf908ded6b08612d583a15d1d0c7bda0/asm-commons-9.9.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.9) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.9/f8de6eead6d24dd0f45bd065bbe112b2cda6ea21/asm-tree-9.9.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.9) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.9/42fdfc0508b43807c8078d6e82ecff2ce2112ae8/asm-util-9.9.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/carte/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+Project directory 'C:\Users\carte\OneDrive\Desktop\Code\MC Mods\FreshAnimations' is located in OneDrive. This is known to cause issues and slower performance. Consider moving the project to a different location.
+Previous process has disowned the lock due to abrupt termination.
+Found existing cache lock file (ACQUIRED_PREVIOUS_OWNER_DISOWNED), rebuilding loom cache. This may have been caused by a failed or canceled build.
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+:extracting yarn-1.21.1+build.3-v2.jar
+:merging mappings
+:merged mappings in 254ms
+
+[Incubating] Problems report is available at: file:///C:/Users/carte/OneDrive/Desktop/Code/MC%20Mods/FreshAnimations/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring root project 'FreshAnimations'.
+> Could not resolve all files for configuration ':modImplementation'.
+   > Could not find entity-model-features-809319-5650222.jar (curse.maven:entity-model-features-809319:5650222).
+     Searched in the following locations:
+         https://cursemaven.com/curse/maven/entity-model-features-809319/5650222/entity-model-features-809319-5650222.jar
+   > Could not find entity-texture-features-562854-5652125.jar (curse.maven:entity-texture-features-562854:5652125).
+     Searched in the following locations:
+         https://cursemaven.com/curse/maven/entity-texture-features-562854/5652125/entity-texture-features-562854-5652125.jar
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 5s
+Watched directory hierarchies: []
